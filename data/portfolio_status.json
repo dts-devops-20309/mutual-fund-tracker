@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-16T15:45:18+00:00",
+  "run_at": "2026-12-09T03:52:12+00:00",
   "funds": {
     "ICIINF": {
       "source": "manual",
@@ -15,11 +15,11 @@
     },
     "NIPMID": {
       "source": "nippon",
-      "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-31-Oct-26.xls",
-      "month": "2026-10",
-      "as_of": "2026-10-31",
+      "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls",
+      "month": "2026-11",
+      "as_of": "2026-11-30",
       "sheet": "GF",
-      "stocks": 100
+      "stocks": 99
     },
     "HDFMID": {
       "source": "manual",
@@ -27,7 +27,7 @@
     },
     "MOSMID": {
       "source": "motilal",
-      "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/month-end-portfolio/2026/nov/Scheme%20Portfolio%20Details%20October%202026.xlsx",
+      "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/month-end-portfolio/2026/nov/Scheme%20Portfolio%20Details%20October%2020261.xlsx",
       "month": "2026-10",
       "as_of": "2026-10-31",
       "sheet": "YO07",
@@ -39,11 +39,11 @@
     },
     "NIPLC": {
       "source": "nippon",
-      "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-31-Oct-26.xls",
-      "month": "2026-10",
-      "as_of": "2026-10-31",
+      "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls",
+      "month": "2026-11",
+      "as_of": "2026-11-30",
       "sheet": "EA",
-      "stocks": 68
+      "stocks": 66
     }
   }
 }

@@ -1,0 +1,1210 @@
+{
+  "month": "2026-11",
+  "funds": {
+    "NIPLC": {
+      "as_of": "2026-11-30",
+      "aum_cr": 59236.23,
+      "asset_mix": {
+        "equity_pct": 99.4,
+        "debt_pct": 0.0,
+        "other_pct": 0.0,
+        "cash_pct": 0.6
+      },
+      "holdings": [
+        {
+          "name": "HDFC Bank Limited",
+          "isin": "INE040A01034",
+          "industry": "Banks",
+          "pct": 9.83,
+          "kind": "equity"
+        },
+        {
+          "name": "ICICI Bank Limited",
+          "isin": "INE090A01021",
+          "industry": "Banks",
+          "pct": 6.26,
+          "kind": "equity"
+        },
+        {
+          "name": "Axis Bank Limited",
+          "isin": "INE238A01034",
+          "industry": "Banks",
+          "pct": 5.49,
+          "kind": "equity"
+        },
+        {
+          "name": "Reliance Industries Limited",
+          "isin": "INE002A01018",
+          "industry": "Petroleum Products",
+          "pct": 4.54,
+          "kind": "equity"
+        },
+        {
+          "name": "State Bank of India",
+          "isin": "INE062A01020",
+          "industry": "Banks",
+          "pct": 3.95,
+          "kind": "equity"
+        },
+        {
+          "name": "ITC Limited",
+          "isin": "INE154A01025",
+          "industry": "Diversified FMCG",
+          "pct": 3.95,
+          "kind": "equity"
+        },
+        {
+          "name": "Bajaj Finance Limited",
+          "isin": "INE296A01032",
+          "industry": "Finance",
+          "pct": 3.74,
+          "kind": "equity"
+        },
+        {
+          "name": "Larsen & Toubro Limited",
+          "isin": "INE018A01030",
+          "industry": "Construction",
+          "pct": 3.65,
+          "kind": "equity"
+        },
+        {
+          "name": "Infosys Limited",
+          "isin": "INE009A01021",
+          "industry": "IT - Software",
+          "pct": 3.47,
+          "kind": "equity"
+        },
+        {
+          "name": "Tata Consultancy Services Limited",
+          "isin": "INE467B01029",
+          "industry": "IT - Software",
+          "pct": 3.25,
+          "kind": "equity"
+        },
+        {
+          "name": "Hindustan Unilever Limited",
+          "isin": "INE030A01027",
+          "industry": "Diversified FMCG",
+          "pct": 2.9,
+          "kind": "equity"
+        },
+        {
+          "name": "Mahindra & Mahindra Limited",
+          "isin": "INE101A01026",
+          "industry": "Automobiles",
+          "pct": 2.56,
+          "kind": "equity"
+        },
+        {
+          "name": "Kotak Mahindra Bank Limited",
+          "isin": "INE237A01036",
+          "industry": "Banks",
+          "pct": 2.5,
+          "kind": "equity"
+        },
+        {
+          "name": "Avenue Supermarts Limited",
+          "isin": "INE192R01011",
+          "industry": "Retailing",
+          "pct": 2.44,
+          "kind": "equity"
+        },
+        {
+          "name": "Eternal Limited",
+          "isin": "INE758T01015",
+          "industry": "Retailing",
+          "pct": 2.15,
+          "kind": "equity"
+        },
+        {
+          "name": "Sun Pharmaceutical Industries Limited",
+          "isin": "INE044A01036",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 2.05,
+          "kind": "equity"
+        },
+        {
+          "name": "Samvardhana Motherson International Limited",
+          "isin": "INE775A01035",
+          "industry": "Auto Components",
+          "pct": 1.81,
+          "kind": "equity"
+        },
+        {
+          "name": "NTPC Limited",
+          "isin": "INE733E01010",
+          "industry": "Power",
+          "pct": 1.7,
+          "kind": "equity"
+        },
+        {
+          "name": "Divi's Laboratories Limited",
+          "isin": "INE361B01024",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 1.54,
+          "kind": "equity"
+        },
+        {
+          "name": "Trent Limited",
+          "isin": "INE849A01020",
+          "industry": "Retailing",
+          "pct": 1.36,
+          "kind": "equity"
+        },
+        {
+          "name": "HDFC Life Insurance Company Limited",
+          "isin": "INE795G01014",
+          "industry": "Insurance",
+          "pct": 1.32,
+          "kind": "equity"
+        },
+        {
+          "name": "GE Vernova T&D India Limited",
+          "isin": "INE200A01026",
+          "industry": "Electrical Equipment",
+          "pct": 1.18,
+          "kind": "equity"
+        },
+        {
+          "name": "Tata Power Company Limited",
+          "isin": "INE245A01021",
+          "industry": "Power",
+          "pct": 1.1,
+          "kind": "equity"
+        },
+        {
+          "name": "SBI Life Insurance Company Limited",
+          "isin": "INE123W01016",
+          "industry": "Insurance",
+          "pct": 1.07,
+          "kind": "equity"
+        },
+        {
+          "name": "Cipla Limited",
+          "isin": "INE059A01026",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 1.0,
+          "kind": "equity"
+        },
+        {
+          "name": "Maruti Suzuki India Limited",
+          "isin": "INE585B01010",
+          "industry": "Automobiles",
+          "pct": 0.94,
+          "kind": "equity"
+        },
+        {
+          "name": "HCL Technologies Limited",
+          "isin": "INE860A01027",
+          "industry": "IT - Software",
+          "pct": 0.94,
+          "kind": "equity"
+        },
+        {
+          "name": "Tech Mahindra Limited",
+          "isin": "INE669C01036",
+          "industry": "IT - Software",
+          "pct": 0.93,
+          "kind": "equity"
+        },
+        {
+          "name": "Dr. Reddy's Laboratories Limited",
+          "isin": "INE089A01031",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 0.92,
+          "kind": "equity"
+        },
+        {
+          "name": "ABB India Limited",
+          "isin": "INE117A01022",
+          "industry": "Electrical Equipment",
+          "pct": 0.9,
+          "kind": "equity"
+        },
+        {
+          "name": "Mankind Pharma Limited",
+          "isin": "INE634S01028",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 0.9,
+          "kind": "equity"
+        },
+        {
+          "name": "Bajaj Auto Limited",
+          "isin": "INE917I01010",
+          "industry": "Automobiles",
+          "pct": 0.89,
+          "kind": "equity"
+        },
+        {
+          "name": "Shree Cement Limited",
+          "isin": "INE070A01015",
+          "industry": "Cement & Cement Products",
+          "pct": 0.89,
+          "kind": "equity"
+        },
+        {
+          "name": "Cholamandalam Investment and Finance Company Ltd",
+          "isin": "INE121A01024",
+          "industry": "Finance",
+          "pct": 0.87,
+          "kind": "equity"
+        },
+        {
+          "name": "Tata Consumer Products Limited",
+          "isin": "INE192A01025",
+          "industry": "Agricultural Food & other Products",
+          "pct": 0.85,
+          "kind": "equity"
+        },
+        {
+          "name": "Godrej Consumer Products Limited",
+          "isin": "INE102D01028",
+          "industry": "Personal Products",
+          "pct": 0.82,
+          "kind": "equity"
+        },
+        {
+          "name": "Meesho Ltd",
+          "isin": "INE0VDM01015",
+          "industry": "Retailing",
+          "pct": 0.8,
+          "kind": "equity"
+        },
+        {
+          "name": "Chalet Hotels Limited",
+          "isin": "INE427F01016",
+          "industry": "Leisure Services",
+          "pct": 0.73,
+          "kind": "equity"
+        },
+        {
+          "name": "Lupin Limited",
+          "isin": "INE326A01037",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 0.71,
+          "kind": "equity"
+        },
+        {
+          "name": "Swiggy Limited",
+          "isin": "INE00H001014",
+          "industry": "Retailing",
+          "pct": 0.69,
+          "kind": "equity"
+        },
+        {
+          "name": "Hindustan Aeronautics Limited",
+          "isin": "INE066F01020",
+          "industry": "Aerospace & Defense",
+          "pct": 0.68,
+          "kind": "equity"
+        },
+        {
+          "name": "Jubilant Foodworks Limited",
+          "isin": "INE797F01020",
+          "industry": "Leisure Services",
+          "pct": 0.65,
+          "kind": "equity"
+        },
+        {
+          "name": "United Spirits Limited",
+          "isin": "INE854D01024",
+          "industry": "Beverages",
+          "pct": 0.64,
+          "kind": "equity"
+        },
+        {
+          "name": "Siemens Limited",
+          "isin": "INE003A01024",
+          "industry": "Electrical Equipment",
+          "pct": 0.62,
+          "kind": "equity"
+        },
+        {
+          "name": "Siemens Energy India Limited",
+          "isin": "INE1NPP01017",
+          "industry": "Electrical Equipment",
+          "pct": 0.59,
+          "kind": "equity"
+        },
+        {
+          "name": "Vishal Mega Mart Limited",
+          "isin": "INE01EA01019",
+          "industry": "Retailing",
+          "pct": 0.59,
+          "kind": "equity"
+        },
+        {
+          "name": "United Breweries Limited",
+          "isin": "INE686F01025",
+          "industry": "Beverages",
+          "pct": 0.58,
+          "kind": "equity"
+        },
+        {
+          "name": "The Indian Hotels Company Limited",
+          "isin": "INE053A01029",
+          "industry": "Leisure Services",
+          "pct": 0.57,
+          "kind": "equity"
+        },
+        {
+          "name": "Gillette India Limited",
+          "isin": "INE322A01010",
+          "industry": "Personal Products",
+          "pct": 0.53,
+          "kind": "equity"
+        },
+        {
+          "name": "NTPC Green Energy Limited",
+          "isin": "INE0ONG01011",
+          "industry": "Power",
+          "pct": 0.53,
+          "kind": "equity"
+        },
+        {
+          "name": "Vedanta Aluminium Metal Limited",
+          "isin": "INE1CDF01017",
+          "industry": "Non - Ferrous Metals",
+          "pct": 0.51,
+          "kind": "equity"
+        },
+        {
+          "name": "Triparty Repo",
+          "isin": "",
+          "pct": 0.51,
+          "kind": "cash"
+        },
+        {
+          "name": "Dixon Technologies (India) Limited",
+          "isin": "INE935N01020",
+          "industry": "Consumer Durables",
+          "pct": 0.5,
+          "kind": "equity"
+        },
+        {
+          "name": "PB Fintech Limited",
+          "isin": "INE417T01026",
+          "industry": "Financial Technology (Fintech)",
+          "pct": 0.5,
+          "kind": "equity"
+        },
+        {
+          "name": "Colgate Palmolive (India) Limited",
+          "isin": "INE259A01022",
+          "industry": "Personal Products",
+          "pct": 0.49,
+          "kind": "equity"
+        },
+        {
+          "name": "Varun Beverages Limited",
+          "isin": "INE200M01039",
+          "industry": "Beverages",
+          "pct": 0.44,
+          "kind": "equity"
+        },
+        {
+          "name": "LG Electronics India Ltd",
+          "isin": "INE324D01010",
+          "industry": "Consumer Durables",
+          "pct": 0.42,
+          "kind": "equity"
+        },
+        {
+          "name": "SBI Cards and Payment Services Limited",
+          "isin": "INE018E01016",
+          "industry": "Finance",
+          "pct": 0.42,
+          "kind": "equity"
+        },
+        {
+          "name": "EIH Limited",
+          "isin": "INE230A01023",
+          "industry": "Leisure Services",
+          "pct": 0.37,
+          "kind": "equity"
+        },
+        {
+          "name": "Devyani International Limited",
+          "isin": "INE872J01023",
+          "industry": "Leisure Services",
+          "pct": 0.35,
+          "kind": "equity"
+        },
+        {
+          "name": "Dabur India Limited",
+          "isin": "INE016A01026",
+          "industry": "Personal Products",
+          "pct": 0.34,
+          "kind": "equity"
+        },
+        {
+          "name": "Union Bank of India",
+          "isin": "INE692A01016",
+          "industry": "Banks",
+          "pct": 0.32,
+          "kind": "equity"
+        },
+        {
+          "name": "Jio Platforms Limited",
+          "isin": "INE0BJO01010",
+          "industry": "Telecom - Services",
+          "pct": 0.28,
+          "kind": "equity"
+        },
+        {
+          "name": "Max Financial Services Limited",
+          "isin": "INE180A01020",
+          "industry": "Insurance",
+          "pct": 0.26,
+          "kind": "equity"
+        },
+        {
+          "name": "Linde India Limited",
+          "isin": "INE473A01011",
+          "industry": "Chemicals & Petrochemicals",
+          "pct": 0.25,
+          "kind": "equity"
+        },
+        {
+          "name": "PVR INOX Limited",
+          "isin": "INE191H01014",
+          "industry": "Entertainment",
+          "pct": 0.23,
+          "kind": "equity"
+        },
+        {
+          "name": "National Stock Exchange Of India Ltd",
+          "isin": "INE721I01024",
+          "industry": "Capital Markets",
+          "pct": 0.15,
+          "kind": "equity"
+        },
+        {
+          "name": "Net Current Assets",
+          "isin": "",
+          "pct": 0.09,
+          "kind": "cash"
+        }
+      ],
+      "source": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls"
+    },
+    "NIPMID": {
+      "as_of": "2026-11-30",
+      "aum_cr": 53832.19,
+      "asset_mix": {
+        "equity_pct": 99.49,
+        "debt_pct": 0.0,
+        "other_pct": 0.0,
+        "cash_pct": 0.51
+      },
+      "holdings": [
+        {
+          "name": "Multi Commodity Exchange of India Limited",
+          "isin": "INE745G01043",
+          "industry": "Capital Markets",
+          "pct": 3.73,
+          "kind": "equity"
+        },
+        {
+          "name": "The Federal Bank Limited",
+          "isin": "INE171A01029",
+          "industry": "Banks",
+          "pct": 2.88,
+          "kind": "equity"
+        },
+        {
+          "name": "BSE Limited",
+          "isin": "INE118H01025",
+          "industry": "Capital Markets",
+          "pct": 2.71,
+          "kind": "equity"
+        },
+        {
+          "name": "Eternal Limited",
+          "isin": "INE758T01015",
+          "industry": "Retailing",
+          "pct": 2.7,
+          "kind": "equity"
+        },
+        {
+          "name": "AU Small Finance Bank Limited",
+          "isin": "INE949L01017",
+          "industry": "Banks",
+          "pct": 2.68,
+          "kind": "equity"
+        },
+        {
+          "name": "Fortis Healthcare Limited",
+          "isin": "INE061F01013",
+          "industry": "Healthcare Services",
+          "pct": 2.65,
+          "kind": "equity"
+        },
+        {
+          "name": "One 97 Communications Limited",
+          "isin": "INE982J01020",
+          "industry": "Financial Technology (Fintech)",
+          "pct": 2.54,
+          "kind": "equity"
+        },
+        {
+          "name": "Info Edge (India) Limited",
+          "isin": "INE663F01032",
+          "industry": "Retailing",
+          "pct": 2.47,
+          "kind": "equity"
+        },
+        {
+          "name": "ICICI Lombard General Insurance Company Limited",
+          "isin": "INE765G01017",
+          "industry": "Insurance",
+          "pct": 2.1,
+          "kind": "equity"
+        },
+        {
+          "name": "REC Limited",
+          "isin": "INE020B01018",
+          "industry": "Finance",
+          "pct": 2.02,
+          "kind": "equity"
+        },
+        {
+          "name": "GE Vernova T&D India Limited",
+          "isin": "INE200A01026",
+          "industry": "Electrical Equipment",
+          "pct": 1.98,
+          "kind": "equity"
+        },
+        {
+          "name": "Mankind Pharma Limited",
+          "isin": "INE634S01028",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 1.98,
+          "kind": "equity"
+        },
+        {
+          "name": "Persistent Systems Limited",
+          "isin": "INE262H01021",
+          "industry": "IT - Software",
+          "pct": 1.97,
+          "kind": "equity"
+        },
+        {
+          "name": "Varun Beverages Limited",
+          "isin": "INE200M01039",
+          "industry": "Beverages",
+          "pct": 1.84,
+          "kind": "equity"
+        },
+        {
+          "name": "Gland Pharma Limited",
+          "isin": "INE068V01023",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 1.8,
+          "kind": "equity"
+        },
+        {
+          "name": "Bharat Forge Limited",
+          "isin": "INE465A01025",
+          "industry": "Auto Components",
+          "pct": 1.74,
+          "kind": "equity"
+        },
+        {
+          "name": "Max Healthcare Institute Limited",
+          "isin": "INE027H01010",
+          "industry": "Healthcare Services",
+          "pct": 1.71,
+          "kind": "equity"
+        },
+        {
+          "name": "Samvardhana Motherson International Limited",
+          "isin": "INE775A01035",
+          "industry": "Auto Components",
+          "pct": 1.67,
+          "kind": "equity"
+        },
+        {
+          "name": "Voltas Limited",
+          "isin": "INE226A01021",
+          "industry": "Consumer Durables",
+          "pct": 1.54,
+          "kind": "equity"
+        },
+        {
+          "name": "The Indian Hotels Company Limited",
+          "isin": "INE053A01029",
+          "industry": "Leisure Services",
+          "pct": 1.48,
+          "kind": "equity"
+        },
+        {
+          "name": "Cholamandalam Financial Holdings Limited",
+          "isin": "INE149A01033",
+          "industry": "Finance",
+          "pct": 1.4,
+          "kind": "equity"
+        },
+        {
+          "name": "ICICI Bank Limited",
+          "isin": "INE090A01021",
+          "industry": "Banks",
+          "pct": 1.39,
+          "kind": "equity"
+        },
+        {
+          "name": "Bharat Heavy Electricals Limited",
+          "isin": "INE257A01026",
+          "industry": "Electrical Equipment",
+          "pct": 1.37,
+          "kind": "equity"
+        },
+        {
+          "name": "Shree Cement Limited",
+          "isin": "INE070A01015",
+          "industry": "Cement & Cement Products",
+          "pct": 1.31,
+          "kind": "equity"
+        },
+        {
+          "name": "Alkem Laboratories Limited",
+          "isin": "INE540L01014",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 1.31,
+          "kind": "equity"
+        },
+        {
+          "name": "Prestige Estates Projects Limited",
+          "isin": "INE811K01011",
+          "industry": "Realty",
+          "pct": 1.31,
+          "kind": "equity"
+        },
+        {
+          "name": "HDFC Bank Limited",
+          "isin": "INE040A01034",
+          "industry": "Banks",
+          "pct": 1.3,
+          "kind": "equity"
+        },
+        {
+          "name": "Max Financial Services Limited",
+          "isin": "INE180A01020",
+          "industry": "Insurance",
+          "pct": 1.3,
+          "kind": "equity"
+        },
+        {
+          "name": "Tube Investments of India Limited",
+          "isin": "INE974X01010",
+          "industry": "Auto Components",
+          "pct": 1.27,
+          "kind": "equity"
+        },
+        {
+          "name": "Indus Towers Limited",
+          "isin": "INE121J01017",
+          "industry": "Telecom - Services",
+          "pct": 1.27,
+          "kind": "equity"
+        },
+        {
+          "name": "NTPC Green Energy Limited",
+          "isin": "INE0ONG01011",
+          "industry": "Power",
+          "pct": 1.19,
+          "kind": "equity"
+        },
+        {
+          "name": "Power Finance Corporation Limited",
+          "isin": "INE134E01011",
+          "industry": "Finance",
+          "pct": 1.16,
+          "kind": "equity"
+        },
+        {
+          "name": "FSN E-Commerce Ventures Limited",
+          "isin": "INE388Y01029",
+          "industry": "Retailing",
+          "pct": 1.13,
+          "kind": "equity"
+        },
+        {
+          "name": "Indian Bank",
+          "isin": "INE562A01011",
+          "industry": "Banks",
+          "pct": 1.09,
+          "kind": "equity"
+        },
+        {
+          "name": "Ashok Leyland Limited",
+          "isin": "INE208A01029",
+          "industry": "Agricultural, Commercial & Construction Vehicles",
+          "pct": 1.05,
+          "kind": "equity"
+        },
+        {
+          "name": "Angel One Limited",
+          "isin": "INE732I01021",
+          "industry": "Capital Markets",
+          "pct": 1.04,
+          "kind": "equity"
+        },
+        {
+          "name": "Dixon Technologies (India) Limited",
+          "isin": "INE935N01020",
+          "industry": "Consumer Durables",
+          "pct": 1.02,
+          "kind": "equity"
+        },
+        {
+          "name": "IPCA Laboratories Limited",
+          "isin": "INE571A01038",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 1.01,
+          "kind": "equity"
+        },
+        {
+          "name": "Supreme Industries Limited",
+          "isin": "INE195A01028",
+          "industry": "Industrial Products",
+          "pct": 1.0,
+          "kind": "equity"
+        },
+        {
+          "name": "Trent Limited",
+          "isin": "INE849A01020",
+          "industry": "Retailing",
+          "pct": 0.99,
+          "kind": "equity"
+        },
+        {
+          "name": "Radico Khaitan Limited",
+          "isin": "INE944F01028",
+          "industry": "Beverages",
+          "pct": 0.97,
+          "kind": "equity"
+        },
+        {
+          "name": "Cummins India Limited",
+          "isin": "INE298A01020",
+          "industry": "Industrial Products",
+          "pct": 0.95,
+          "kind": "equity"
+        },
+        {
+          "name": "Jubilant Foodworks Limited",
+          "isin": "INE797F01020",
+          "industry": "Leisure Services",
+          "pct": 0.89,
+          "kind": "equity"
+        },
+        {
+          "name": "Balkrishna Industries Limited",
+          "isin": "INE787D01026",
+          "industry": "Auto Components",
+          "pct": 0.88,
+          "kind": "equity"
+        },
+        {
+          "name": "NTPC Limited",
+          "isin": "INE733E01010",
+          "industry": "Power",
+          "pct": 0.87,
+          "kind": "equity"
+        },
+        {
+          "name": "ZF Commercial Vehicle Control Systems India Limited",
+          "isin": "INE342J01019",
+          "industry": "Auto Components",
+          "pct": 0.86,
+          "kind": "equity"
+        },
+        {
+          "name": "APL Apollo Tubes Limited",
+          "isin": "INE702C01027",
+          "industry": "Industrial Products",
+          "pct": 0.86,
+          "kind": "equity"
+        },
+        {
+          "name": "Lupin Limited",
+          "isin": "INE326A01037",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 0.86,
+          "kind": "equity"
+        },
+        {
+          "name": "RBL Bank Limited",
+          "isin": "INE976G01028",
+          "industry": "Banks",
+          "pct": 0.81,
+          "kind": "equity"
+        },
+        {
+          "name": "Swiggy Limited",
+          "isin": "INE00H001014",
+          "industry": "Retailing",
+          "pct": 0.8,
+          "kind": "equity"
+        },
+        {
+          "name": "Sundaram Finance Limited",
+          "isin": "INE660A01013",
+          "industry": "Finance",
+          "pct": 0.78,
+          "kind": "equity"
+        },
+        {
+          "name": "CG Power and Industrial Solutions Limited",
+          "isin": "INE067A01029",
+          "industry": "Electrical Equipment",
+          "pct": 0.77,
+          "kind": "equity"
+        },
+        {
+          "name": "NLC India Limited",
+          "isin": "INE589A01014",
+          "industry": "Power",
+          "pct": 0.77,
+          "kind": "equity"
+        },
+        {
+          "name": "Bharat Electronics Limited",
+          "isin": "INE263A01024",
+          "industry": "Aerospace & Defense",
+          "pct": 0.76,
+          "kind": "equity"
+        },
+        {
+          "name": "Torrent Power Limited",
+          "isin": "INE813H01021",
+          "industry": "Power",
+          "pct": 0.76,
+          "kind": "equity"
+        },
+        {
+          "name": "Page Industries Limited",
+          "isin": "INE761H01022",
+          "industry": "Textiles & Apparels",
+          "pct": 0.74,
+          "kind": "equity"
+        },
+        {
+          "name": "HDB Financial Services Limited",
+          "isin": "INE756I01012",
+          "industry": "Finance",
+          "pct": 0.71,
+          "kind": "equity"
+        },
+        {
+          "name": "Vishal Mega Mart Limited",
+          "isin": "INE01EA01019",
+          "industry": "Retailing",
+          "pct": 0.65,
+          "kind": "equity"
+        },
+        {
+          "name": "Endurance Technologies Limited",
+          "isin": "INE913H01037",
+          "industry": "Auto Components",
+          "pct": 0.63,
+          "kind": "equity"
+        },
+        {
+          "name": "Mahindra & Mahindra Financial Services Limited",
+          "isin": "INE774D01024",
+          "industry": "Finance",
+          "pct": 0.62,
+          "kind": "equity"
+        },
+        {
+          "name": "Schaeffler India Limited",
+          "isin": "INE513A01022",
+          "industry": "Auto Components",
+          "pct": 0.61,
+          "kind": "equity"
+        },
+        {
+          "name": "United Breweries Limited",
+          "isin": "INE686F01025",
+          "industry": "Beverages",
+          "pct": 0.59,
+          "kind": "equity"
+        },
+        {
+          "name": "Blue Star Limited",
+          "isin": "INE472A01039",
+          "industry": "Consumer Durables",
+          "pct": 0.59,
+          "kind": "equity"
+        },
+        {
+          "name": "Carborundum Universal Limited",
+          "isin": "INE120A01034",
+          "industry": "Industrial Products",
+          "pct": 0.59,
+          "kind": "equity"
+        },
+        {
+          "name": "LG Electronics India Ltd",
+          "isin": "INE324D01010",
+          "industry": "Consumer Durables",
+          "pct": 0.57,
+          "kind": "equity"
+        },
+        {
+          "name": "Gujarat Fluorochemicals Limited",
+          "isin": "INE09N301011",
+          "industry": "Chemicals & Petrochemicals",
+          "pct": 0.55,
+          "kind": "equity"
+        },
+        {
+          "name": "Hindustan Aeronautics Limited",
+          "isin": "INE066F01020",
+          "industry": "Aerospace & Defense",
+          "pct": 0.54,
+          "kind": "equity"
+        },
+        {
+          "name": "Mphasis Limited",
+          "isin": "INE356A01018",
+          "industry": "IT - Software",
+          "pct": 0.53,
+          "kind": "equity"
+        },
+        {
+          "name": "Triparty Repo",
+          "isin": "",
+          "pct": 0.53,
+          "kind": "cash"
+        },
+        {
+          "name": "Dalmia Bharat Limited",
+          "isin": "INE00R701025",
+          "industry": "Cement & Cement Products",
+          "pct": 0.48,
+          "kind": "equity"
+        },
+        {
+          "name": "Astral Limited",
+          "isin": "INE006I01046",
+          "industry": "Industrial Products",
+          "pct": 0.47,
+          "kind": "equity"
+        },
+        {
+          "name": "Bajaj Housing Finance Limited",
+          "isin": "INE377Y01014",
+          "industry": "Finance",
+          "pct": 0.46,
+          "kind": "equity"
+        },
+        {
+          "name": "Prudent Corporate Advisory Services Limited",
+          "isin": "INE00F201020",
+          "industry": "Capital Markets",
+          "pct": 0.45,
+          "kind": "equity"
+        },
+        {
+          "name": "Coromandel International Limited",
+          "isin": "INE169A01031",
+          "industry": "Fertilizers & Agrochemicals",
+          "pct": 0.45,
+          "kind": "equity"
+        },
+        {
+          "name": "Bank of India",
+          "isin": "INE084A01016",
+          "industry": "Banks",
+          "pct": 0.44,
+          "kind": "equity"
+        },
+        {
+          "name": "Colgate Palmolive (India) Limited",
+          "isin": "INE259A01022",
+          "industry": "Personal Products",
+          "pct": 0.44,
+          "kind": "equity"
+        },
+        {
+          "name": "Piramal Finance Limited",
+          "isin": "INE202B01038",
+          "industry": "Finance",
+          "pct": 0.43,
+          "kind": "equity"
+        },
+        {
+          "name": "Union Bank of India",
+          "isin": "INE692A01016",
+          "industry": "Banks",
+          "pct": 0.42,
+          "kind": "equity"
+        },
+        {
+          "name": "Apar Industries Limited",
+          "isin": "INE372A01015",
+          "industry": "Electrical Equipment",
+          "pct": 0.42,
+          "kind": "equity"
+        },
+        {
+          "name": "Devyani International Limited",
+          "isin": "INE872J01023",
+          "industry": "Leisure Services",
+          "pct": 0.42,
+          "kind": "equity"
+        },
+        {
+          "name": "Container Corporation of India Limited",
+          "isin": "INE111A01025",
+          "industry": "Transport Services",
+          "pct": 0.41,
+          "kind": "equity"
+        },
+        {
+          "name": "Sundram Fasteners Limited",
+          "isin": "INE387A01021",
+          "industry": "Auto Components",
+          "pct": 0.39,
+          "kind": "equity"
+        },
+        {
+          "name": "HDFC Asset Management Company Limited",
+          "isin": "INE127D01025",
+          "industry": "Capital Markets",
+          "pct": 0.39,
+          "kind": "equity"
+        },
+        {
+          "name": "3M India Limited",
+          "isin": "INE470A01017",
+          "industry": "Diversified",
+          "pct": 0.39,
+          "kind": "equity"
+        },
+        {
+          "name": "MTAR Technologies Limited",
+          "isin": "INE864I01014",
+          "industry": "Electrical Equipment",
+          "pct": 0.38,
+          "kind": "equity"
+        },
+        {
+          "name": "Timken India Limited",
+          "isin": "INE325A01013",
+          "industry": "Industrial Products",
+          "pct": 0.37,
+          "kind": "equity"
+        },
+        {
+          "name": "Gujarat Energy Ltd",
+          "isin": "INE844O01030",
+          "industry": "Gas",
+          "pct": 0.35,
+          "kind": "equity"
+        },
+        {
+          "name": "Sanofi Consumer Healthcare India Limited",
+          "isin": "INE0UOS01011",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 0.35,
+          "kind": "equity"
+        },
+        {
+          "name": "Hindustan Petroleum Corporation Limited",
+          "isin": "INE094A01015",
+          "industry": "Petroleum Products",
+          "pct": 0.34,
+          "kind": "equity"
+        },
+        {
+          "name": "ITC Hotels Limited",
+          "isin": "INE379A01028",
+          "industry": "Leisure Services",
+          "pct": 0.33,
+          "kind": "equity"
+        },
+        {
+          "name": "JK Cement Limited",
+          "isin": "INE823G01014",
+          "industry": "Cement & Cement Products",
+          "pct": 0.31,
+          "kind": "equity"
+        },
+        {
+          "name": "NMDC Limited",
+          "isin": "INE584A01023",
+          "industry": "Minerals & Mining",
+          "pct": 0.29,
+          "kind": "equity"
+        },
+        {
+          "name": "GlaxoSmithKline Pharmaceuticals Limited",
+          "isin": "INE159A01016",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 0.29,
+          "kind": "equity"
+        },
+        {
+          "name": "Restaurant Brands Asia Limited",
+          "isin": "INE07T201019",
+          "industry": "Leisure Services",
+          "pct": 0.25,
+          "kind": "equity"
+        },
+        {
+          "name": "Crompton Greaves Consumer Electricals Limited",
+          "isin": "INE299U01018",
+          "industry": "Consumer Durables",
+          "pct": 0.23,
+          "kind": "equity"
+        },
+        {
+          "name": "Bata India Limited",
+          "isin": "INE176A01028",
+          "industry": "Consumer Durables",
+          "pct": 0.22,
+          "kind": "equity"
+        },
+        {
+          "name": "Natco Pharma Limited",
+          "isin": "INE987B01026",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 0.22,
+          "kind": "equity"
+        },
+        {
+          "name": "Deepak Nitrite Limited",
+          "isin": "INE288B01029",
+          "industry": "Chemicals & Petrochemicals",
+          "pct": 0.19,
+          "kind": "equity"
+        },
+        {
+          "name": "Tata Communications Limited",
+          "isin": "INE151A01013",
+          "industry": "Telecom - Services",
+          "pct": 0.19,
+          "kind": "equity"
+        },
+        {
+          "name": "Sanofi India Limited",
+          "isin": "INE058A01010",
+          "industry": "Pharmaceuticals & Biotechnology",
+          "pct": 0.11,
+          "kind": "equity"
+        },
+        {
+          "name": "Net Current Assets",
+          "isin": "",
+          "pct": -0.02,
+          "kind": "cash"
+        }
+      ],
+      "source": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls"
+    }
+  }
+}
