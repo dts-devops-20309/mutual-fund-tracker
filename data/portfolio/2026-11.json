@@ -1,6 +1,241 @@
 {
   "month": "2026-11",
   "funds": {
+    "MOSMID": {
+      "as_of": "2026-11-30",
+      "aum_cr": 44187.49,
+      "asset_mix": {
+        "equity_pct": 95.16,
+        "debt_pct": 0.0,
+        "other_pct": 0.0,
+        "cash_pct": 4.84
+      },
+      "holdings": [
+        {
+          "name": "One 97 Communications Limited",
+          "isin": "INE982J01020",
+          "industry": "Financial Technology (Fintech)",
+          "pct": 8.62,
+          "kind": "equity"
+        },
+        {
+          "name": "Kalyan Jewellers India Limited",
+          "isin": "INE303R01014",
+          "industry": "Consumer Durables",
+          "pct": 8.47,
+          "kind": "equity"
+        },
+        {
+          "name": "Eternal Limited",
+          "isin": "INE758T01015",
+          "industry": "Retailing",
+          "pct": 7.29,
+          "kind": "equity"
+        },
+        {
+          "name": "Coforge Limited",
+          "isin": "INE591G01025",
+          "industry": "IT - Software",
+          "pct": 5.7,
+          "kind": "equity"
+        },
+        {
+          "name": "Aditya Birla Capital Limited",
+          "isin": "INE674K01013",
+          "industry": "Finance",
+          "pct": 4.74,
+          "kind": "equity"
+        },
+        {
+          "name": "Triparty Repo",
+          "isin": "",
+          "pct": 4.52,
+          "kind": "cash"
+        },
+        {
+          "name": "Multi Commodity Exchange of India Limited",
+          "isin": "INE745G01043",
+          "industry": "Capital Markets",
+          "pct": 4.23,
+          "kind": "equity"
+        },
+        {
+          "name": "Persistent Systems Ltd",
+          "isin": "INE262H01021",
+          "industry": "IT - Software",
+          "pct": 4.2,
+          "kind": "equity"
+        },
+        {
+          "name": "Billionbrains Garage Ventures Ltd",
+          "isin": "INE0HOQ01053",
+          "industry": "Capital Markets",
+          "pct": 4.15,
+          "kind": "equity"
+        },
+        {
+          "name": "KEI Industries Limited",
+          "isin": "INE878B01027",
+          "industry": "Industrial Products",
+          "pct": 3.33,
+          "kind": "equity"
+        },
+        {
+          "name": "Shriram Finance Limited",
+          "isin": "INE721A01047",
+          "industry": "Finance",
+          "pct": 3.28,
+          "kind": "equity"
+        },
+        {
+          "name": "Dixon Technologies (India) Limited",
+          "isin": "INE935N01020",
+          "industry": "Consumer Durables",
+          "pct": 3.11,
+          "kind": "equity"
+        },
+        {
+          "name": "Sterlite Technologies Limited",
+          "isin": "INE089C01029",
+          "industry": "Telecom - Equipment & Accessories",
+          "pct": 3.08,
+          "kind": "equity"
+        },
+        {
+          "name": "Lenskart Solutions Limited",
+          "isin": "INE956O01016",
+          "industry": "Retailing",
+          "pct": 2.97,
+          "kind": "equity"
+        },
+        {
+          "name": "Prestige Estates Projects Limited",
+          "isin": "INE811K01011",
+          "industry": "Realty",
+          "pct": 2.67,
+          "kind": "equity"
+        },
+        {
+          "name": "Samvardhana Motherson International Limited",
+          "isin": "INE775A01035",
+          "industry": "Auto Components",
+          "pct": 2.47,
+          "kind": "equity"
+        },
+        {
+          "name": "BSE Limited",
+          "isin": "INE118H01025",
+          "industry": "Capital Markets",
+          "pct": 2.41,
+          "kind": "equity"
+        },
+        {
+          "name": "IDFC First Bank Limited",
+          "isin": "INE092T01019",
+          "industry": "Banks",
+          "pct": 2.38,
+          "kind": "equity"
+        },
+        {
+          "name": "ICICI Prudential Asset Management Company Limited",
+          "isin": "INE346A01027",
+          "industry": "Capital Markets",
+          "pct": 2.25,
+          "kind": "equity"
+        },
+        {
+          "name": "Bharti Hexacom Limited",
+          "isin": "INE343G01021",
+          "industry": "Telecom - Services",
+          "pct": 2.21,
+          "kind": "equity"
+        },
+        {
+          "name": "Tube Investments Of India Limited",
+          "isin": "INE974X01010",
+          "industry": "Auto Components",
+          "pct": 2.18,
+          "kind": "equity"
+        },
+        {
+          "name": "Bharat Electronics Limited",
+          "isin": "INE263A01024",
+          "industry": "Aerospace & Defense",
+          "pct": 1.92,
+          "kind": "equity"
+        },
+        {
+          "name": "Premier Energies Limited",
+          "isin": "INE0BS701011",
+          "industry": "Electrical Equipment",
+          "pct": 1.88,
+          "kind": "equity"
+        },
+        {
+          "name": "InterGlobe Aviation Limited",
+          "isin": "INE646L01027",
+          "industry": "Transport Services",
+          "pct": 1.81,
+          "kind": "equity"
+        },
+        {
+          "name": "PB Fintech Limited",
+          "isin": "INE417T01026",
+          "industry": "Financial Technology (Fintech)",
+          "pct": 1.69,
+          "kind": "equity"
+        },
+        {
+          "name": "Suzlon Energy Limited",
+          "isin": "INE040H01021",
+          "industry": "Electrical Equipment",
+          "pct": 1.66,
+          "kind": "equity"
+        },
+        {
+          "name": "L&T Finance Limited",
+          "isin": "INE498L01015",
+          "industry": "Finance",
+          "pct": 1.59,
+          "kind": "equity"
+        },
+        {
+          "name": "Waaree Energies Limited",
+          "isin": "INE377N01017",
+          "industry": "Electrical Equipment",
+          "pct": 1.42,
+          "kind": "equity"
+        },
+        {
+          "name": "Max Healthcare Institute Limited",
+          "isin": "INE027H01010",
+          "industry": "Healthcare Services",
+          "pct": 1.38,
+          "kind": "equity"
+        },
+        {
+          "name": "Meesho Ltd",
+          "isin": "INE0VDM01015",
+          "industry": "Retailing",
+          "pct": 1.35,
+          "kind": "equity"
+        },
+        {
+          "name": "Adani Enterprises Limited",
+          "isin": "INE423A01024",
+          "industry": "Metals & Minerals Trading",
+          "pct": 0.72,
+          "kind": "equity"
+        },
+        {
+          "name": "Net Receivables / (Payables)",
+          "isin": "",
+          "pct": 0.32,
+          "kind": "cash"
+        }
+      ],
+      "source": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/month-end-portfolio/2026/dec/Scheme%20Portfolio%20Details%20November%202026.xlsx"
+    },
     "NIPLC": {
       "as_of": "2026-11-30",
       "aum_cr": 59236.23,

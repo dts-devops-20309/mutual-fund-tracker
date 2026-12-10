@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-09T03:52:12+00:00",
+  "run_at": "2026-12-10T07:47:46+00:00",
   "funds": {
     "ICIINF": {
       "source": "manual",
@@ -27,11 +27,11 @@
     },
     "MOSMID": {
       "source": "motilal",
-      "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/month-end-portfolio/2026/nov/Scheme%20Portfolio%20Details%20October%2020261.xlsx",
-      "month": "2026-10",
-      "as_of": "2026-10-31",
+      "url": "https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/month-end-portfolio/2026/dec/Scheme%20Portfolio%20Details%20November%202026.xlsx",
+      "month": "2026-11",
+      "as_of": "2026-11-30",
       "sheet": "YO07",
-      "stocks": 31
+      "stocks": 30
     },
     "ICILC": {
       "source": "manual",
