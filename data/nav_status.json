@@ -1,48 +1,48 @@
 {
-  "run_at": "2026-12-11T09:20:14+00:00",
+  "run_at": "2026-12-12T09:50:53+00:00",
   "errors": [],
-  "amfi_nav_date": "2026-12-10",
+  "amfi_nav_date": "2026-12-11",
   "funds": {
     "ICIINF": {
       "first": "2013-01-02",
-      "last": "2026-12-10",
-      "points": 3430,
+      "last": "2026-12-11",
+      "points": 3431,
       "stale": false
     },
     "BANSC": {
       "first": "2020-02-26",
-      "last": "2026-12-10",
-      "points": 1683,
+      "last": "2026-12-11",
+      "points": 1684,
       "stale": false
     },
     "NIPMID": {
       "first": "2013-01-02",
-      "last": "2026-12-10",
-      "points": 3430,
+      "last": "2026-12-11",
+      "points": 3431,
       "stale": false
     },
     "HDFMID": {
       "first": "2013-01-01",
-      "last": "2026-12-10",
-      "points": 3431,
+      "last": "2026-12-11",
+      "points": 3432,
       "stale": false
     },
     "MOSMID": {
       "first": "2014-02-25",
-      "last": "2026-12-10",
-      "points": 3144,
+      "last": "2026-12-11",
+      "points": 3145,
       "stale": false
     },
     "ICILC": {
       "first": "2013-01-02",
-      "last": "2026-12-10",
-      "points": 3430,
+      "last": "2026-12-11",
+      "points": 3431,
       "stale": false
     },
     "NIPLC": {
       "first": "2013-01-02",
-      "last": "2026-12-10",
-      "points": 3430,
+      "last": "2026-12-11",
+      "points": 3431,
       "stale": false
     }
   },
