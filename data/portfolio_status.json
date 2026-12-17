@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-10T07:47:46+00:00",
+  "run_at": "2026-12-17T00:27:07+00:00",
   "funds": {
     "ICIINF": {
       "source": "manual",
@@ -7,11 +7,9 @@
     },
     "BANSC": {
       "source": "bandhan",
-      "url": "https://storage.googleapis.com/nonprod-static-assets-121to59kaawfgfi7bol/2026/11/848512f0-bandhan-small-cap-fund-31-oct-26.xlsx",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "month": "2026-10",
-      "as_of": "2026-10-31",
-      "sheet": "IDF271",
-      "stocks": 267
+      "as_of": "2026-10-31"
     },
     "NIPMID": {
       "source": "nippon",
