@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-24T23:09:21+00:00",
+  "run_at": "2026-12-30T23:57:24+00:00",
   "funds": {
     "ICIINF": {
       "source": "manual",
@@ -15,11 +15,9 @@
     },
     "NIPMID": {
       "source": "nippon",
-      "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "month": "2026-11",
-      "as_of": "2026-11-30",
-      "sheet": "GF",
-      "stocks": 99
+      "as_of": "2026-11-30"
     },
     "HDFMID": {
       "source": "manual",
@@ -39,11 +37,9 @@
     },
     "NIPLC": {
       "source": "nippon",
-      "url": "https://mf.nipponindiaim.com/InvestorServices/FactsheetsDocuments/NIMF-MONTHLY-PORTFOLIO-30-Nov-26.xls",
+      "error": "HTTPError: HTTP Error 403: Forbidden",
       "month": "2026-11",
-      "as_of": "2026-11-30",
-      "sheet": "EA",
-      "stocks": 66
+      "as_of": "2026-11-30"
     }
   }
 }
